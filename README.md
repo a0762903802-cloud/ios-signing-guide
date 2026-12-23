@@ -1,6 +1,6 @@
 # iOS 签名与安装排查指南（ios-signing-guide）
 
-本仓库整理 iOS 应用内测分发、IPA 安装与证书签名过程中的常见问题排查步骤与机制说明，涵盖“无法验证 App”、超级签与企业签对比、iOS 开发者模式开启、签名应用闪退定位、IPA 安装方式对比等内容，持续更新。
+本仓库整理 iOS 应用内测分发、IPA 安装与证书签名过程中的常见问题排查步骤与机制说明，涵盖“无法验证 App”、超级签与企业签对比、iOS 开发者模式开启、签名应用闪退定位、IPA 安装方式对比、p12 证书结构与失效排查等内容，持续更新。
 
 ## 在线免费检测工具
 
@@ -18,6 +18,7 @@
 | 03 | iOS 开发者模式怎么打开？开启步骤、设置里找不到入口的原因 | [docs/03-ios-developer-mode-guide.md](docs/03-ios-developer-mode-guide.md) |
 | 04 | iOS 签名应用打开就闪退？先别急着卸载，按这 4 步定位原因并保住本地数据 | [docs/04-ios-signed-app-crash-troubleshooting.md](docs/04-ios-signed-app-crash-troubleshooting.md) |
 | 05 | iPhone 怎么安装 IPA 文件？4 种主流签名安装方式对比与实操避坑指南 | [docs/05-iphone-install-ipa-signing-guide.md](docs/05-iphone-install-ipa-signing-guide.md) |
+| 06 | iOS 签名里的 p12 证书到底是什么？从 PKCS#12 结构、导出导入到失效排查实操 | [docs/06-ios-p12-certificate-guide.md](docs/06-ios-p12-certificate-guide.md) |
 
 ## 说明
 
