@@ -19,6 +19,7 @@
 | 04 | iOS 签名应用打开就闪退？先别急着卸载，按这 4 步定位原因并保住本地数据 | [docs/04-ios-signed-app-crash-troubleshooting.md](docs/04-ios-signed-app-crash-troubleshooting.md) |
 | 05 | iPhone 怎么安装 IPA 文件？4 种主流签名安装方式对比与实操避坑指南 | [docs/05-iphone-install-ipa-signing-guide.md](docs/05-iphone-install-ipa-signing-guide.md) |
 | 06 | iOS 签名里的 p12 证书到底是什么？从 PKCS#12 结构、导出导入到失效排查实操 | [docs/06-ios-p12-certificate-guide.md](docs/06-ios-p12-certificate-guide.md) |
+| 07 | iOS 应用免上架分发怎么选？超级签、企业签、MDM 与 TestFlight 工程选型实战 | [docs/07-ios-signing-selection-guide.md](docs/07-ios-signing-selection-guide.md) |
 
 ## 说明
 
