@@ -20,6 +20,7 @@
 | 05 | iPhone 怎么安装 IPA 文件？4 种主流签名安装方式对比与实操避坑指南 | [docs/05-iphone-install-ipa-signing-guide.md](docs/05-iphone-install-ipa-signing-guide.md) |
 | 06 | iOS 签名里的 p12 证书到底是什么？从 PKCS#12 结构、导出导入到失效排查实操 | [docs/06-ios-p12-certificate-guide.md](docs/06-ios-p12-certificate-guide.md) |
 | 07 | iOS 应用免上架分发怎么选？超级签、企业签、MDM 与 TestFlight 工程选型实战 | [docs/07-ios-signing-selection-guide.md](docs/07-ios-signing-selection-guide.md) |
+| 08 | iOS 企业证书签名（企业签）技术拆解：从 In-House 证书机制、安装信任到掉签排查 | [docs/08-ios-enterprise-signing-guide.md](docs/08-ios-enterprise-signing-guide.md) |
 
 ## 说明
 
