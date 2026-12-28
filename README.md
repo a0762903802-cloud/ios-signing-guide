@@ -24,6 +24,7 @@
 | 09 | iOS 独享企业签与共享企业签工程拆解：证书隔离机制、连带掉签排查与真伪核验清单 | [docs/09-exclusive-vs-shared-enterprise-signing.md](docs/09-exclusive-vs-shared-enterprise-signing.md) |
 | 10 | 免费苹果签名靠谱吗？拆解个人自签7天限制、共享企业签掉签风险与超级签免费试用一个月 | [docs/10-free-ios-signing-guide.md](docs/10-free-ios-signing-guide.md) |
 | 11 | iOS 超级签服务商技术评估手册：从 Ad-Hoc 描述文件机制、计费口径到真机试测清单 | [docs/11-ios-super-sign-provider-evaluation.md](docs/11-ios-super-sign-provider-evaluation.md) |
+| 12 | iOS TestFlight（TF上架）工程实操与分发选型：从构建打包、Beta 审核避坑到超级签/免费签名对比 | [docs/12-ios-testflight-tf-distribution-guide.md](docs/12-ios-testflight-tf-distribution-guide.md) |
 
 ## 说明
 
