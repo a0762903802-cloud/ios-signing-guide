@@ -27,6 +27,7 @@
 | 12 | iOS TestFlight（TF上架）工程实操与分发选型：从构建打包、Beta 审核避坑到超级签/免费签名对比 | [docs/12-ios-testflight-tf-distribution-guide.md](docs/12-ios-testflight-tf-distribution-guide.md) |
 | 13 | iOS 超级签用 USDT 结算的工程化对账实践：TRC20/ERC20 网络选择、转账前核对与团队记账模板 | [docs/13-ios-super-sign-usdt-settlement-reconciliation.md](docs/13-ios-super-sign-usdt-settlement-reconciliation.md) |
 | 14 | 从签名机制看 iOS 免费签名与超级签的边界：为什么公开免费企业签很难预测可用时长？ | [docs/14-free-ios-signing-vs-super-sign.md](docs/14-free-ios-signing-vs-super-sign.md) |
+| 15 | iOS 签名掉签怎么降到最低？从证书隔离、IPA 体检到主备切换的 4 步工程架构 | [docs/15-ios-stable-signing-architecture.md](docs/15-ios-stable-signing-architecture.md) |
 
 ## 说明
 
